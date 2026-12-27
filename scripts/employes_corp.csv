@@ -1,0 +1,9 @@
+﻿Prenom;Nom;Login;Fonction;Departement;Groupe_Securite;Description
+Marc;Lefebvre;m.lefebvre;Directeur Technique;Direction;GG_Direction;Gerant et Directeur Technique - ESN Corp
+Sophie;Martin;s.martin;Responsable Administrative et RH;Administration;GG_Administration;Gestion RH, facturation et administratif
+Thomas;Bernard;t.bernard;Administrateur Systemes et Reseaux;Technique;GG_Techniciens;Consultant Infra Senior N2/N3
+Julie;Petit;j.petit;Administratrice Systemes et Reseaux;Technique;GG_Techniciens;Consultante Infra et Virtualisation VMware
+Lucas;Robert;l.robert;Technicien Support N2;Technique;GG_Techniciens;Support N2, GLPI et maintien en condition operationnelle
+Chloe;Richard;c.richard;Technicienne Support N1/N2;Technique;GG_Techniciens;Support utilisateurs, deploiement postes et ticketing
+Nicolas;Durand;n.durand;Ingenieur Reseaux et Securite;Technique;GG_Techniciens;Administration VyOS, pare-feu et VPN
+Emma;Moreau;e.moreau;Alternante Technicienne Systemes;Technique;GG_Alternants;Alternante TSSR - Support N1 et supervision
